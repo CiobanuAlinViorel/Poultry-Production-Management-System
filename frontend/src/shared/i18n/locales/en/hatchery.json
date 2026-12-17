@@ -1,0 +1,79 @@
+{
+  "code": "Code",
+  "status": "Status",
+  "type": "Type",
+  "createFailed": "Could not save. Check the data and try again.",
+  "noMatches": "Nothing matches the filters.",
+  "incubators": "Incubators",
+  "eggBatches": "Egg batches",
+  "incubations": "Incubations",
+  "chickBatches": "Chick batches",
+  "new": {
+    "incubators": "New incubator",
+    "eggs": "Receive eggs",
+    "incubations": "Set eggs",
+    "chicks": "Record hatch"
+  },
+  "stats": {
+    "weeklySetCapacity": "Weekly set capacity",
+    "incubators": "Incubators",
+    "eggCapacity": "{{eggs}} eggs in total",
+    "eggsInStore": "Eggs in store",
+    "activeIncubations": "Active incubations",
+    "eggsInIncubation": "Eggs in incubation",
+    "usage": "{{pct}}% of incubator capacity",
+    "chicksAvailable": "Chicks available"
+  },
+  "manufacturer": "Manufacturer",
+  "model": "Model",
+  "capacityEggs": "Capacity (eggs)",
+  "incubatorType": {
+    "SETTER": "Setter",
+    "HATCHER": "Hatcher",
+    "COMBI": "Combi (setter + hatcher)"
+  },
+  "incubatorStatus": {
+    "AVAILABLE": "Available",
+    "IN_USE": "In use",
+    "CLEANING": "Cleaning",
+    "MAINTENANCE": "Maintenance",
+    "OUT_OF_SERVICE": "Out of service"
+  },
+  "noIncubators": "No incubators yet.",
+  "batchCode": "Batch code",
+  "breed": "Breed",
+  "collectionDate": "Collected on",
+  "qtyAccepted": "Eggs accepted",
+  "qtyAvailable": "Available",
+  "eggReceptionHelp": "Record the hatching eggs accepted at reception; rejected eggs are not entered.",
+  "eggStatus": {
+    "IN_STORE": "In store",
+    "PARTIALLY_SET": "Partially set",
+    "FULLY_SET": "Fully set",
+    "DISCARDED": "Discarded"
+  },
+  "noEggBatches": "No egg batches received yet.",
+  "setter": "Setter",
+  "setAt": "Set on",
+  "expectedHatch": "Expected hatch",
+  "qtySet": "Eggs set",
+  "incubationHelp": "Hatch is expected 21 days after setting; the date is filled in automatically and can be changed.",
+  "incubationStatus": {
+    "SET": "Set",
+    "CANDLED": "Candled",
+    "TRANSFERRED": "Transferred to hatcher",
+    "HATCHED": "Hatched",
+    "CLOSED": "Closed",
+    "ABORTED": "Aborted"
+  },
+  "noIncubations": "No incubations yet.",
+  "hatchDate": "Hatch date",
+  "grade": "Grade",
+  "chickStatus": {
+    "AVAILABLE": "Available",
+    "RESERVED": "Reserved",
+    "DISPATCHED": "Dispatched",
+    "CULLED": "Culled"
+  },
+  "noChickBatches": "No chick batches yet."
+}

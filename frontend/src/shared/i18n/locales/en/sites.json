@@ -1,0 +1,66 @@
+{
+  "noSites": "No sites yet.",
+  "noMatches": "No sites match the filters.",
+  "code": "Code",
+  "name": "Name",
+  "address": "Address",
+  "county": "County",
+  "status": "Status",
+  "active": "Active",
+  "inactive": "Inactive",
+  "createFailed": "Could not save. Check the data and try again.",
+  "requiredFields": "Fill in every required field.",
+  "editSite": "Edit site",
+  "inactiveHelp": "Inactive: kept for history, no new operations",
+  "salesLink": "Sales",
+  "viewCards": "Cards",
+  "viewTable": "Table",
+  "capacityHouses": "Capacity (houses)",
+  "capacityHousesHelp": "How many houses the site is planned to have.",
+  "weeklySetCapacity": "Weekly set capacity (eggs)",
+  "weeklySetCapacityHelp": "Eggs that can be set per week; used to plan incubation.",
+  "dailyCapacityBirds": "Daily capacity (birds)",
+  "dailyCapacityBirdsHelp": "Birds that can be processed per day; used to plan sessions.",
+  "capacity": {
+    "farm": "Capacity (birds)",
+    "parent-flock": "Capacity (birds)",
+    "hatchery": "Weekly set capacity (eggs)",
+    "slaughterhouse": "Daily capacity (birds)"
+  },
+  "stats": {
+    "houses": "Houses",
+    "activeLots": "Active lots",
+    "liveBirds": "Live birds",
+    "area": "Area",
+    "activeFlocks": "Active flocks",
+    "eggs7Days": "Eggs (7 days)",
+    "incubators": "Incubators",
+    "eggsInStore": "Eggs in store",
+    "eggsInIncubation": "Eggs in incubation",
+    "chicksAvailable": "Chicks available",
+    "lines": "Lines",
+    "lineSpeed": "Line speed",
+    "openSessions": "Open sessions",
+    "birdsPlanned": "Birds planned"
+  },
+  "farm": {
+    "title": "Farms",
+    "subtitle": "Broiler farms; houses, silos and lots are managed per farm",
+    "new": "New farm"
+  },
+  "parent-flock": {
+    "title": "Breeder sites",
+    "subtitle": "Parent flock sites; flocks and production are managed per site",
+    "new": "New breeder site"
+  },
+  "hatchery": {
+    "title": "Hatcheries",
+    "subtitle": "Incubation sites; incubators and batches are managed per site",
+    "new": "New hatchery"
+  },
+  "slaughterhouse": {
+    "title": "Slaughterhouses",
+    "subtitle": "Processing sites; lines and sessions are managed per site",
+    "new": "New slaughterhouse"
+  }
+}

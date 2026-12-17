@@ -1,0 +1,79 @@
+{
+  "code": "Cod",
+  "status": "Stare",
+  "type": "Tip",
+  "createFailed": "Nu s-a putut salva. Verifică datele și încearcă din nou.",
+  "noMatches": "Nimic nu corespunde filtrelor.",
+  "incubators": "Incubatoare",
+  "eggBatches": "Loturi de ouă",
+  "incubations": "Incubări",
+  "chickBatches": "Loturi de pui",
+  "new": {
+    "incubators": "Incubator nou",
+    "eggs": "Recepție ouă",
+    "incubations": "Încarcă ouă",
+    "chicks": "Înregistrează ecloziunea"
+  },
+  "stats": {
+    "weeklySetCapacity": "Capacitate săptămânală de incubare",
+    "incubators": "Incubatoare",
+    "eggCapacity": "{{eggs}} ouă în total",
+    "eggsInStore": "Ouă în depozit",
+    "activeIncubations": "Incubări active",
+    "eggsInIncubation": "Ouă în incubare",
+    "usage": "{{pct}}% din capacitatea incubatoarelor",
+    "chicksAvailable": "Pui disponibili"
+  },
+  "manufacturer": "Producător",
+  "model": "Model",
+  "capacityEggs": "Capacitate (ouă)",
+  "incubatorType": {
+    "SETTER": "Incubator (setter)",
+    "HATCHER": "Eclozionator (hatcher)",
+    "COMBI": "Combinat (setter + hatcher)"
+  },
+  "incubatorStatus": {
+    "AVAILABLE": "Disponibil",
+    "IN_USE": "În uz",
+    "CLEANING": "În curățare",
+    "MAINTENANCE": "În mentenanță",
+    "OUT_OF_SERVICE": "Scos din uz"
+  },
+  "noIncubators": "Nu există încă incubatoare.",
+  "batchCode": "Cod lot",
+  "breed": "Rasă",
+  "collectionDate": "Data colectării",
+  "qtyAccepted": "Ouă acceptate",
+  "qtyAvailable": "Disponibile",
+  "eggReceptionHelp": "Înregistrează ouăle de incubat acceptate la recepție; ouăle respinse nu se introduc.",
+  "eggStatus": {
+    "IN_STORE": "În depozit",
+    "PARTIALLY_SET": "Parțial încărcat",
+    "FULLY_SET": "Încărcat complet",
+    "DISCARDED": "Eliminat"
+  },
+  "noEggBatches": "Nu s-au recepționat încă loturi de ouă.",
+  "setter": "Incubator",
+  "setAt": "Data încărcării",
+  "expectedHatch": "Ecloziune estimată",
+  "qtySet": "Ouă încărcate",
+  "incubationHelp": "Ecloziunea are loc la 21 de zile după încărcare; data se completează automat și poate fi modificată.",
+  "incubationStatus": {
+    "SET": "Încărcat",
+    "CANDLED": "Ovoscopat",
+    "TRANSFERRED": "Transferat în eclozionator",
+    "HATCHED": "Eclozionat",
+    "CLOSED": "Închis",
+    "ABORTED": "Anulat"
+  },
+  "noIncubations": "Nu există încă incubări.",
+  "hatchDate": "Data ecloziunii",
+  "grade": "Calitate",
+  "chickStatus": {
+    "AVAILABLE": "Disponibil",
+    "RESERVED": "Rezervat",
+    "DISPATCHED": "Livrat",
+    "CULLED": "Eliminat"
+  },
+  "noChickBatches": "Nu există încă loturi de pui."
+}

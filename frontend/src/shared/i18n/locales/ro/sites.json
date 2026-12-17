@@ -1,0 +1,66 @@
+{
+  "noSites": "Nu există încă locații.",
+  "noMatches": "Nicio locație nu corespunde filtrelor.",
+  "code": "Cod",
+  "name": "Denumire",
+  "address": "Adresă",
+  "county": "Județ",
+  "status": "Stare",
+  "active": "Activă",
+  "inactive": "Inactivă",
+  "createFailed": "Nu s-a putut salva. Verifică datele și încearcă din nou.",
+  "requiredFields": "Completează toate câmpurile obligatorii.",
+  "editSite": "Editează locația",
+  "inactiveHelp": "Inactivă: păstrată pentru istoric, fără operațiuni noi",
+  "salesLink": "Vânzări",
+  "viewCards": "Carduri",
+  "viewTable": "Tabel",
+  "capacityHouses": "Capacitate (hale)",
+  "capacityHousesHelp": "Câte hale sunt planificate pentru stație.",
+  "weeklySetCapacity": "Capacitate săptămânală de incubare (ouă)",
+  "weeklySetCapacityHelp": "Ouă care pot fi încărcate pe săptămână; folosită la planificarea incubării.",
+  "dailyCapacityBirds": "Capacitate zilnică (păsări)",
+  "dailyCapacityBirdsHelp": "Păsări care pot fi procesate pe zi; folosită la planificarea sesiunilor.",
+  "capacity": {
+    "farm": "Capacitate (păsări)",
+    "parent-flock": "Capacitate (păsări)",
+    "hatchery": "Capacitate săptămânală (ouă)",
+    "slaughterhouse": "Capacitate zilnică (păsări)"
+  },
+  "stats": {
+    "houses": "Hale",
+    "activeLots": "Loturi active",
+    "liveBirds": "Păsări vii",
+    "area": "Suprafață",
+    "activeFlocks": "Efective active",
+    "eggs7Days": "Ouă (7 zile)",
+    "incubators": "Incubatoare",
+    "eggsInStore": "Ouă în depozit",
+    "eggsInIncubation": "Ouă în incubare",
+    "chicksAvailable": "Pui disponibili",
+    "lines": "Linii",
+    "lineSpeed": "Viteză linii",
+    "openSessions": "Sesiuni deschise",
+    "birdsPlanned": "Păsări planificate"
+  },
+  "farm": {
+    "title": "Ferme",
+    "subtitle": "Ferme de broileri; halele, silozurile și loturile se gestionează per fermă",
+    "new": "Fermă nouă"
+  },
+  "parent-flock": {
+    "title": "Stații reproducție",
+    "subtitle": "Stații pentru efective de reproducție; efectivele și producția se gestionează per stație",
+    "new": "Stație nouă"
+  },
+  "hatchery": {
+    "title": "Stații de incubație",
+    "subtitle": "Stații de incubație; incubatoarele și loturile se gestionează per stație",
+    "new": "Stație nouă"
+  },
+  "slaughterhouse": {
+    "title": "Abatoare",
+    "subtitle": "Unități de procesare; liniile și sesiunile se gestionează per unitate",
+    "new": "Abator nou"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "appName": "PPMS",
+  "home": {
+    "welcome": "Welcome, {{name}}",
+    "noModules": "You have no module access yet. Contact an administrator.",
+    "manage": "Manage",
+    "view": "View",
+    "tiles": {
+      "parentFlock": {
+        "title": "Parent flocks",
+        "description": "Breeder sites, flocks, daily production and egg batches.",
+        "count": "Breeder sites"
+      },
+      "hatchery": {
+        "title": "Hatchery",
+        "description": "Hatcheries, incubators, egg and chick batches.",
+        "count": "Hatcheries"
+      },
+      "farm": {
+        "title": "Farms",
+        "description": "Farms, houses, silos, lots, daily sheets and deliveries.",
+        "count": "Farms"
+      },
+      "slaughterhouse": {
+        "title": "Slaughterhouse",
+        "description": "Slaughterhouses, processing lines and slaughter sessions.",
+        "count": "Slaughterhouses"
+      },
+      "sales": {
+        "title": "Sales",
+        "description": "Customers, sales orders and dispatch orders.",
+        "count": "Customers"
+      },
+      "users": {
+        "title": "Users",
+        "description": "User accounts, status and role assignments.",
+        "count": "Accounts"
+      },
+      "roles": {
+        "title": "Roles & permissions",
+        "description": "Role catalogue, scopes and permissions.",
+        "count": "Roles"
+      }
+    }
+  },
+  "dashboard": "Dashboard",
+  "profile": "Profile",
+  "settings": "Settings",
+  "users": "Users",
+  "logout": "Log out",
+  "logoutAll": "Log out all devices",
+  "save": "Save",
+  "cancel": "Cancel",
+  "edit": "Edit",
+  "delete": "Delete",
+  "search": "Search",
+  "loading": "Loading...",
+  "back": "Back",
+  "next": "Next",
+  "language": "Language",
+  "romanian": "Romanian",
+  "english": "English",
+  "navigation": "Navigation",
+  "menu": "Menu",
+  "close": "Close",
+  "yes": "Yes",
+  "no": "No",
+  "farm": {
+    "dashboard": {
+      "title": "Farms",
+      "description": "Manage farms, houses, lots and daily sheets.",
+      "sites": "Farms",
+      "houses": "Houses",
+      "lots": "Lots"
+    }
+  },
+  "nav": {
+    "operations": "Operations",
+    "administration": "Administration",
+    "parentFlock": "Parent flocks",
+    "hatchery": "Hatchery",
+    "slaughterhouse": "Slaughterhouse",
+    "sales": "Sales",
+    "roles": "Roles & permissions"
+  },
+  "filters": {
+    "showing": "Showing {{shown}} of {{total}}",
+    "clear": "Clear filters",
+    "all": "All",
+    "from": "from",
+    "to": "to"
+  },
+  "modules": {
+    "SYSTEM": "System",
+    "PARENT_FLOCK": "Parent flock",
+    "HATCHERY": "Hatchery",
+    "FARM": "Farms",
+    "SLAUGHTERHOUSE": "Slaughterhouse",
+    "CUSTOM": "Custom"
+  },
+  "scopeTypes": {
+    "GLOBAL": "Global (whole company)",
+    "BREEDER_SITE": "Breeder site",
+    "HATCHERY": "Hatchery",
+    "FARM": "Farm",
+    "SLAUGHTERHOUSE": "Slaughterhouse"
+  },
+  "viewAs": {
+    "button": "View as…",
+    "title": "View the interface as a role",
+    "intro": "Pick a role, and optionally one site, to see the menus, pages and buttons exactly as a user holding that role sees them. Only the display changes: the server keeps applying your administrator rights.",
+    "role": "Role",
+    "scopeType": "Scope type",
+    "site": "Site",
+    "allSites": "Every site of this type",
+    "siteHelp": "Only this site opens, like for a user assigned to it.",
+    "allSitesHelp": "The preview covers every site of this type.",
+    "apply": "Apply",
+    "change": "Change",
+    "tooltip": "Preview the interface as another role sees it (UI only)",
+    "own": "My own view (administrator)",
+    "exit": "Exit preview",
+    "banner": "You are previewing the interface as role \"{{role}}\". Only the display changes; your administrator rights remain active on the server.",
+    "bannerSite": "You are previewing the interface as role \"{{role}}\" on {{site}}. Only the display changes; your administrator rights remain active on the server."
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "usersTitle": "User administration",
+  "userDetails": "User details",
+  "settingsTitle": "System settings",
+  "addUser": "Add user",
+  "name": "Name",
+  "email": "Email",
+  "status": "Status",
+  "roles": "Roles",
+  "actions": {
+    "title": "Actions",
+    "enable": "Enable",
+    "disable": "Disable",
+    "unlock": "Unlock",
+    "resetPassword": "Reset password",
+    "forcePasswordChange": "Force password change",
+    "resetMfa": "Reset MFA"
+  },
+  "active": "Active",
+  "inactive": "Inactive",
+  "locked": "Locked",
+  "createdAt": "Created at",
+  "updatedAt": "Updated at",
+  "general": "General",
+  "notifications": "Notifications",
+  "security": "Security",
+  "organization": "Organization",
+  "timezone": "Time zone",
+  "dateFormat": "Date format",
+  "pageSize": "Page size",
+  "noUsers": "No users found",
+  "userId": "User ID",
+  "permissions": "Permissions",
+  "usersSubtitle": "Accounts from the identity service with their role assignments",
+  "username": "Username",
+  "lastLogin": "Last login",
+  "allStatuses": "All statuses",
+  "noRoles": "No roles",
+  "displayName": "Display name",
+  "locale": "Language",
+  "initialPassword": "Initial password (optional)",
+  "initialPasswordHelp": "If set, the account is active immediately and the user must change the password at first login. Otherwise the account waits for e-mail activation.",
+  "sendActivationEmail": "Send activation e-mail",
+  "createFailed": "Could not save. Check the data and try again.",
+  "userStatus": {
+    "ACTIVE": "Active",
+    "PENDING_ACTIVATION": "Pending activation",
+    "LOCKED": "Locked",
+    "DISABLED": "Disabled"
+  },
+  "account": "Account",
+  "phone": "Phone",
+  "rolesSubtitle": "Active and past role assignments",
+  "assignRole": "Assign role",
+  "assign": "Assign",
+  "role": "Role",
+  "scope": "Scope",
+  "scopeGlobal": "Global (whole company)",
+  "site": "Site",
+  "noSitesForScope": "No sites of this type are registered yet. Create one in its module first.",
+  "reason": "Reason",
+  "assignedAt": "Assigned at",
+  "revoked": "Revoked",
+  "revoke": "Revoke",
+  "scopeType": {
+    "GLOBAL": "Global",
+    "BREEDER_SITE": "Breeder site",
+    "HATCHERY": "Hatchery",
+    "FARM": "Farm",
+    "SLAUGHTERHOUSE": "Slaughterhouse"
+  },
+  "rolesTitle": "Roles & permissions",
+  "rolesPageSubtitle": "Who can do what. SYSTEM_ADMIN always has every permission; MANAGER is read-only everywhere.",
+  "addRole": "New role",
+  "editRole": "Edit role",
+  "addPermission": "New permission",
+  "module": "Module",
+  "allowedScopes": "Allowed scopes",
+  "assignedUsers": "Users",
+  "systemDefined": "system",
+  "allPermissions": "All permissions",
+  "permissionsSubtitle": "Permission keys available to roles",
+  "roleCode": "Code",
+  "roleCodeHelp": "Uppercase identifier, e.g. FEED_PLANNER",
+  "nameRo": "Name (RO)",
+  "nameEn": "Name (EN)",
+  "description": "Description",
+  "systemAdminAllPermissions": "The system administrator automatically receives every permission.",
+  "permissionKey": "Permission key",
+  "permissionKeyHelp": "Format module:resource:action, e.g. farm:lot:write",
+  "managerAllRead": "The manager automatically receives every read permission and cannot change anything.",
+  "allReadPermissions": "Read everything",
+  "noPermissions": "No permissions",
+  "noRolesFound": "No roles match the filters.",
+  "permissionCatalog": "Permission catalogue",
+  "custom": "custom",
+  "resource": "Resource",
+  "usedByRoles": "Used by roles",
+  "catalogIntro": "Every permission reads module : resource : action. The module is the area of the application, the resource is what is worked on (a lot, a daily sheet…) and the action is what may be done with it (read, write, close…). A role is a bundle of permissions; when it is assigned on one site it only applies on that site.",
+  "catalogModuleSubtitle": "{{resources}} resources · {{permissions}} permissions",
+  "scopeRequired": "Choose at least one allowed scope.",
+  "allowedScopesHelp": "Where the role can be assigned. Global = the whole company; a site type = one specific site of that type, chosen when the role is assigned to a user.",
+  "permissionsMatrixHelp": "Tick what the role may do on each resource, or use the buttons to set a whole module at once.",
+  "adminPermsNeedGlobal": "Administration permissions only work for roles assigned globally. Add the Global scope or remove the Administration permissions.",
+  "permissionIntro": "Build the permission in three steps: the module (area of the application), the resource (what is worked on) and the action (what may be done). The key is generated for you.",
+  "permissionExists": "This permission already exists.",
+  "resourceRequired": "Choose or type the resource.",
+  "customPermissionNote": "A new permission only takes effect once an API endpoint checks it; until then it documents intent. Grant it to roles from the role editor.",
+  "access": {
+    "title": "Access",
+    "none": "No access",
+    "read": "Read only",
+    "full": "Full access",
+    "partial": "Partial"
+  },
+  "roleModule": {
+    "SYSTEM": "System",
+    "PARENT_FLOCK": "Parent flock",
+    "HATCHERY": "Hatchery",
+    "FARM": "Farms",
+    "SLAUGHTERHOUSE": "Slaughterhouse",
+    "CUSTOM": "Custom"
+  },
+  "filters": {
+    "anyRole": "Any role",
+    "noRole": "Without any role",
+    "anyScope": "Any scope",
+    "anySite": "Any site",
+    "pickScopeFirst": "Choose a scope first",
+    "county": "County",
+    "anyCounty": "Any county"
+  },
+  "perm": {
+    "step": {
+      "module": "1. Module",
+      "resource": "2. Resource",
+      "resourceHelp": "Pick an existing resource or type a new one (\"feed order\" becomes feed-order).",
+      "action": "3. Action"
+    },
+    "module": {
+      "admin": "Administration",
+      "parent-flock": "Parent flock",
+      "hatchery": "Hatchery",
+      "farm": "Farms",
+      "slaughterhouse": "Slaughterhouse",
+      "reporting": "Reports"
+    },
+    "action": {
+      "read": "Read",
+      "write": "Write",
+      "close": "Close",
+      "approve": "Approve",
+      "delete": "Delete",
+      "export": "Export"
+    },
+    "actionHelp": {
+      "read": "See the resource. Managers receive every read permission automatically.",
+      "write": "Create and edit the resource.",
+      "close": "Close or finalise it, e.g. close a lot after the last delivery.",
+      "approve": "Approve or validate it.",
+      "delete": "Delete it.",
+      "export": "Export its data (Excel, PDF)."
+    },
+    "resource": {
+      "admin": {
+        "role": "Roles",
+        "assignment": "Role assignments",
+        "employee": "Employees & shifts",
+        "user": "User accounts",
+        "setting": "System settings",
+        "catalog": "Catalogues"
+      },
+      "parent-flock": {
+        "site": "Breeder sites",
+        "house": "Houses",
+        "flock": "Flocks",
+        "daily-sheet": "Daily production sheets",
+        "egg-batch": "Hatching egg batches"
+      },
+      "hatchery": {
+        "site": "Hatcheries",
+        "incubator": "Incubators",
+        "egg-batch": "Received egg batches",
+        "incubation-batch": "Incubation batches",
+        "chick-batch": "Chick batches"
+      },
+      "farm": {
+        "site": "Farms",
+        "house": "Houses",
+        "silo": "Silos",
+        "lot": "Broiler lots",
+        "daily-sheet": "Daily sheets",
+        "delivery": "Deliveries"
+      },
+      "slaughterhouse": {
+        "site": "Slaughterhouses",
+        "line": "Processing lines",
+        "session": "Slaughter sessions",
+        "customer": "Customers",
+        "sales-order": "Sales orders",
+        "dispatch-order": "Dispatch orders"
+      },
+      "reporting": {
+        "dashboard": "Reports & KPIs"
+      }
+    },
+    "resourceHelp": {
+      "admin": {
+        "role": "Roles and the permissions they contain",
+        "assignment": "Who holds which role, globally or on one site",
+        "employee": "Employees, teams, shifts and rosters",
+        "user": "Accounts: create, enable/disable, reset password and MFA",
+        "setting": "System and per-site settings",
+        "catalog": "Reference data: breeds, units of measure"
+      },
+      "parent-flock": {
+        "site": "Register and edit breeder sites",
+        "house": "Houses of a breeder site",
+        "flock": "Place and close parent flocks",
+        "daily-sheet": "Eggs, feed, water and mortality per day",
+        "egg-batch": "Collected and stored hatching eggs"
+      },
+      "hatchery": {
+        "site": "Register and edit hatcheries",
+        "incubator": "Setters and hatchers",
+        "egg-batch": "Eggs received from breeder sites",
+        "incubation-batch": "Eggs set into incubation",
+        "chick-batch": "Hatched and graded chicks"
+      },
+      "farm": {
+        "site": "Register and edit broiler farms",
+        "house": "Houses of a farm",
+        "silo": "Feed silos",
+        "lot": "Place broiler lots in houses",
+        "daily-sheet": "Mortality, feed, water and weight per day",
+        "delivery": "Birds sent to the slaughterhouse"
+      },
+      "slaughterhouse": {
+        "site": "Register and edit slaughterhouses",
+        "line": "Processing lines and their speed",
+        "session": "Plan slaughter sessions",
+        "customer": "Company customers",
+        "sales-order": "Customer orders",
+        "dispatch-order": "Goods leaving to customers"
+      },
+      "reporting": {
+        "dashboard": "Reports and KPI dashboards"
+      }
+    }
+  }
+}

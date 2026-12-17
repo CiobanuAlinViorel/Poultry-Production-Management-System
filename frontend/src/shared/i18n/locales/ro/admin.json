@@ -1,0 +1,251 @@
+{
+  "usersTitle": "Administrare utilizatori",
+  "userDetails": "Detalii utilizator",
+  "settingsTitle": "Setări sistem",
+  "addUser": "Adaugă utilizator",
+  "name": "Nume",
+  "email": "Email",
+  "status": "Stare",
+  "roles": "Roluri",
+  "actions": {
+    "title": "Acțiuni",
+    "enable": "Activează",
+    "disable": "Dezactivează",
+    "unlock": "Deblochează",
+    "resetPassword": "Resetează parola",
+    "forcePasswordChange": "Impune schimbarea parolei",
+    "resetMfa": "Resetează MFA"
+  },
+  "active": "Activ",
+  "inactive": "Inactiv",
+  "locked": "Blocat",
+  "createdAt": "Creat la",
+  "updatedAt": "Actualizat la",
+  "general": "General",
+  "notifications": "Notificări",
+  "security": "Securitate",
+  "organization": "Organizație",
+  "timezone": "Fus orar",
+  "dateFormat": "Format dată",
+  "pageSize": "Dimensiune pagină",
+  "noUsers": "Nu există utilizatori",
+  "userId": "ID utilizator",
+  "permissions": "Permisiuni",
+  "usersSubtitle": "Conturi din serviciul de identitate împreună cu rolurile atribuite",
+  "username": "Utilizator",
+  "lastLogin": "Ultima autentificare",
+  "allStatuses": "Toate stările",
+  "noRoles": "Fără roluri",
+  "displayName": "Nume afișat",
+  "locale": "Limbă",
+  "initialPassword": "Parolă inițială (opțional)",
+  "initialPasswordHelp": "Dacă este setată, contul este activ imediat și utilizatorul trebuie să schimbe parola la prima autentificare. Altfel contul așteaptă activarea prin e-mail.",
+  "sendActivationEmail": "Trimite e-mail de activare",
+  "createFailed": "Nu s-a putut salva. Verifică datele și încearcă din nou.",
+  "userStatus": {
+    "ACTIVE": "Activ",
+    "PENDING_ACTIVATION": "Așteaptă activare",
+    "LOCKED": "Blocat",
+    "DISABLED": "Dezactivat"
+  },
+  "account": "Cont",
+  "phone": "Telefon",
+  "rolesSubtitle": "Atribuiri de roluri active și istorice",
+  "assignRole": "Atribuie rol",
+  "assign": "Atribuie",
+  "role": "Rol",
+  "scope": "Scop",
+  "scopeGlobal": "Global (toată compania)",
+  "site": "Locație",
+  "noSitesForScope": "Nu există încă locații de acest tip. Creează una mai întâi în modulul ei.",
+  "reason": "Motiv",
+  "assignedAt": "Atribuit la",
+  "revoked": "Revocat",
+  "revoke": "Revocă",
+  "scopeType": {
+    "GLOBAL": "Global",
+    "BREEDER_SITE": "Stație reproducție",
+    "HATCHERY": "Stație incubație",
+    "FARM": "Fermă",
+    "SLAUGHTERHOUSE": "Abator"
+  },
+  "rolesTitle": "Roluri și permisiuni",
+  "rolesPageSubtitle": "Cine ce poate face. SYSTEM_ADMIN are mereu toate permisiunile; MANAGER are doar citire peste tot.",
+  "addRole": "Rol nou",
+  "editRole": "Editează rolul",
+  "addPermission": "Permisiune nouă",
+  "module": "Modul",
+  "allowedScopes": "Scopuri permise",
+  "assignedUsers": "Utilizatori",
+  "systemDefined": "sistem",
+  "allPermissions": "Toate permisiunile",
+  "permissionsSubtitle": "Chei de permisiuni disponibile rolurilor",
+  "roleCode": "Cod",
+  "roleCodeHelp": "Identificator cu majuscule, ex. FEED_PLANNER",
+  "nameRo": "Denumire (RO)",
+  "nameEn": "Denumire (EN)",
+  "description": "Descriere",
+  "systemAdminAllPermissions": "Administratorul de sistem primește automat toate permisiunile.",
+  "permissionKey": "Cheie permisiune",
+  "permissionKeyHelp": "Format modul:resursă:acțiune, ex. farm:lot:write",
+  "managerAllRead": "Managerul primește automat toate permisiunile de citire și nu poate modifica nimic.",
+  "allReadPermissions": "Citește tot",
+  "noPermissions": "Fără permisiuni",
+  "noRolesFound": "Niciun rol nu corespunde filtrelor.",
+  "permissionCatalog": "Catalog de permisiuni",
+  "custom": "personalizată",
+  "resource": "Resursă",
+  "usedByRoles": "Folosită de roluri",
+  "catalogIntro": "Fiecare permisiune se citește modul : resursă : acțiune. Modulul este zona aplicației, resursa este lucrul asupra căruia se lucrează (un lot, o fișă zilnică…), iar acțiunea este ce se poate face cu ea (citire, scriere, închidere…). Un rol este un pachet de permisiuni; atribuit pe o locație, se aplică doar acolo.",
+  "catalogModuleSubtitle": "{{resources}} resurse · {{permissions}} permisiuni",
+  "scopeRequired": "Alege cel puțin un scop permis.",
+  "allowedScopesHelp": "Unde poate fi atribuit rolul. Global = toată compania; un tip de locație = o anumită locație de acel tip, aleasă la atribuirea rolului unui utilizator.",
+  "permissionsMatrixHelp": "Bifează ce poate face rolul pe fiecare resursă sau folosește butoanele pentru a seta un modul întreg.",
+  "adminPermsNeedGlobal": "Permisiunile de administrare funcționează doar pentru roluri atribuite global. Adaugă scopul Global sau elimină permisiunile de administrare.",
+  "permissionIntro": "Construiește permisiunea în trei pași: modulul (zona aplicației), resursa (asupra a ce se lucrează) și acțiunea (ce se poate face). Cheia se generează automat.",
+  "permissionExists": "Această permisiune există deja.",
+  "resourceRequired": "Alege sau scrie resursa.",
+  "customPermissionNote": "O permisiune nouă are efect doar după ce un endpoint al API-ului o verifică; până atunci doar documentează intenția. Acord-o rolurilor din editorul de roluri.",
+  "access": {
+    "title": "Acces",
+    "none": "Fără acces",
+    "read": "Doar citire",
+    "full": "Acces complet",
+    "partial": "Parțial"
+  },
+  "roleModule": {
+    "SYSTEM": "Sistem",
+    "PARENT_FLOCK": "Efective reproducție",
+    "HATCHERY": "Incubație",
+    "FARM": "Ferme",
+    "SLAUGHTERHOUSE": "Abator",
+    "CUSTOM": "Personalizat"
+  },
+  "filters": {
+    "anyRole": "Orice rol",
+    "noRole": "Fără niciun rol",
+    "anyScope": "Orice scop",
+    "anySite": "Orice locație",
+    "pickScopeFirst": "Alege mai întâi scopul",
+    "county": "Județ",
+    "anyCounty": "Orice județ"
+  },
+  "perm": {
+    "step": {
+      "module": "1. Modul",
+      "resource": "2. Resursă",
+      "resourceHelp": "Alege o resursă existentă sau scrie una nouă („comandă furaj” devine comanda-furaj).",
+      "action": "3. Acțiune"
+    },
+    "module": {
+      "admin": "Administrare",
+      "parent-flock": "Efective reproducție",
+      "hatchery": "Incubație",
+      "farm": "Ferme",
+      "slaughterhouse": "Abator",
+      "reporting": "Rapoarte"
+    },
+    "action": {
+      "read": "Citire",
+      "write": "Scriere",
+      "close": "Închidere",
+      "approve": "Aprobare",
+      "delete": "Ștergere",
+      "export": "Export"
+    },
+    "actionHelp": {
+      "read": "Vede resursa. Managerii primesc automat toate permisiunile de citire.",
+      "write": "Creează și modifică resursa.",
+      "close": "O închide sau o finalizează, ex. închiderea unui lot după ultima livrare.",
+      "approve": "O aprobă sau o validează.",
+      "delete": "O șterge.",
+      "export": "Exportă datele (Excel, PDF)."
+    },
+    "resource": {
+      "admin": {
+        "role": "Roluri",
+        "assignment": "Atribuiri de roluri",
+        "employee": "Angajați și ture",
+        "user": "Conturi de utilizator",
+        "setting": "Setări sistem",
+        "catalog": "Cataloage"
+      },
+      "parent-flock": {
+        "site": "Stații reproducție",
+        "house": "Hale",
+        "flock": "Efective",
+        "daily-sheet": "Fișe zilnice de producție",
+        "egg-batch": "Loturi ouă de incubat"
+      },
+      "hatchery": {
+        "site": "Stații de incubație",
+        "incubator": "Incubatoare",
+        "egg-batch": "Loturi de ouă recepționate",
+        "incubation-batch": "Loturi în incubare",
+        "chick-batch": "Loturi de pui"
+      },
+      "farm": {
+        "site": "Ferme",
+        "house": "Hale",
+        "silo": "Silozuri",
+        "lot": "Loturi de broileri",
+        "daily-sheet": "Fișe zilnice",
+        "delivery": "Livrări"
+      },
+      "slaughterhouse": {
+        "site": "Abatoare",
+        "line": "Linii de procesare",
+        "session": "Sesiuni de sacrificare",
+        "customer": "Clienți",
+        "sales-order": "Comenzi de vânzare",
+        "dispatch-order": "Comenzi de livrare"
+      },
+      "reporting": {
+        "dashboard": "Rapoarte și indicatori"
+      }
+    },
+    "resourceHelp": {
+      "admin": {
+        "role": "Rolurile și permisiunile pe care le conțin",
+        "assignment": "Cine ce rol are, global sau pe o locație",
+        "employee": "Angajați, echipe, ture și planificări",
+        "user": "Conturi: creare, activare/dezactivare, resetare parolă și MFA",
+        "setting": "Setări de sistem și per locație",
+        "catalog": "Date de referință: rase, unități de măsură"
+      },
+      "parent-flock": {
+        "site": "Înregistrarea și editarea stațiilor de reproducție",
+        "house": "Halele unei stații de reproducție",
+        "flock": "Popularea și închiderea efectivelor",
+        "daily-sheet": "Ouă, furaj, apă și mortalitate pe zi",
+        "egg-batch": "Ouă de incubat colectate și depozitate"
+      },
+      "hatchery": {
+        "site": "Înregistrarea și editarea stațiilor de incubație",
+        "incubator": "Incubatoare (setter) și eclozionatoare (hatcher)",
+        "egg-batch": "Ouă primite de la stațiile de reproducție",
+        "incubation-batch": "Ouă încărcate la incubat",
+        "chick-batch": "Pui eclozionați și sortați"
+      },
+      "farm": {
+        "site": "Înregistrarea și editarea fermelor de broileri",
+        "house": "Halele unei ferme",
+        "silo": "Silozuri de furaj",
+        "lot": "Popularea halelor cu loturi de broileri",
+        "daily-sheet": "Mortalitate, furaj, apă și greutate pe zi",
+        "delivery": "Păsări trimise la abator"
+      },
+      "slaughterhouse": {
+        "site": "Înregistrarea și editarea abatoarelor",
+        "line": "Liniile de procesare și viteza lor",
+        "session": "Planificarea sesiunilor de sacrificare",
+        "customer": "Clienții companiei",
+        "sales-order": "Comenzile clienților",
+        "dispatch-order": "Marfa care pleacă spre clienți"
+      },
+      "reporting": {
+        "dashboard": "Rapoarte și panouri de indicatori"
+      }
+    }
+  }
+}
